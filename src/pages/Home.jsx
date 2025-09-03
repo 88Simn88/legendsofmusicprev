@@ -33,8 +33,7 @@ const phases = [
 
   {/* Texto descriptivo */}
   <p className="text-lg md:text-2xl text-gray-200 mb-8 max-w-xl">
-    Music NFT game on the blockchain. Collect, play, and
-    become a musical legend.
+   Music NFT game on Immutable X. Collect, play, and become a musical legend.
   </p>
 
   {/* Botón */}
@@ -66,17 +65,17 @@ const phases = [
         {[
           {
             title: "Musical NFTs",
-            text: "Collect legendary instruments and unique cards with real value on the blockchain.",
+            text: "Collect legendary instruments and unique NFT cards with real value on Immutable X",
             img: "./img/card1.png"
           },
           {
             title: "Play & Progress",
-            text: "Level up, earn rewards, and unlock epic music as you advance.",
+            text: "Level up, earn rewards, and unlock epic music as you advance, all secured on Immutable X",
             img: "./img/card2a.jpg"
           },
           {
             title: "Blockchain Power",
-            text: "Built on blockchain technology to ensure security and real ownership.",
+            text: "Built on Immutable X blockchain technology to ensure security, zero gas fees, and true ownership.",
             img: "./img/card3.jpg"
           },
         ].map((feature, i) => (
